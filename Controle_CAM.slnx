@@ -1,0 +1,6 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="Controle_CAM/Controle_CAM.vcxproj" />
+</Solution>
